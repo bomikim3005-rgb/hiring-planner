@@ -1,0 +1,842 @@
+role,skill,importance
+engineering_manager,People management,core
+engineering_manager,System design,core
+engineering_manager,Project / program management,core
+engineering_manager,Code review,core
+engineering_manager,Stakeholder management,core
+engineering_manager,Agile / Scrum,core
+engineering_manager,Cross-functional leadership,nice to have
+engineering_manager,Roadmapping,nice to have
+engineering_manager,OKRs,nice to have
+engineering_manager,Distributed systems,nice to have
+engineering_manager,Coaching,nice to have
+engineering_manager,Performance management,nice to have
+product_marketing_manager,Positioning and messaging,core
+product_marketing_manager,Go-to-market,core
+product_marketing_manager,Market research,core
+product_marketing_manager,Segmentation and personas,core
+product_marketing_manager,Sales enablement,core
+product_marketing_manager,Copywriting,core
+product_marketing_manager,Pricing and packaging,nice to have
+product_marketing_manager,Content marketing,nice to have
+product_marketing_manager,Customer discovery,nice to have
+product_marketing_manager,Presenting to executives,nice to have
+product_marketing_manager,Cross-functional leadership,nice to have
+product_marketing_manager,"Product analytics (Amplitude, Mixpanel)",nice to have
+technical_program_manager,Project / program management,core
+technical_program_manager,Stakeholder management,core
+technical_program_manager,Cross-functional leadership,core
+technical_program_manager,System design,core
+technical_program_manager,Agile / Scrum,core
+technical_program_manager,Risk management,core
+technical_program_manager,Jira,nice to have
+technical_program_manager,Confluence,nice to have
+technical_program_manager,Roadmapping,nice to have
+technical_program_manager,Distributed systems,nice to have
+technical_program_manager,Communication,nice to have
+technical_program_manager,Presenting to executives,nice to have
+technical_product_manager,Product strategy,core
+technical_product_manager,Roadmapping,core
+technical_product_manager,"Product requirements (PRDs, user stories)",core
+technical_product_manager,System design,core
+technical_product_manager,API design,core
+technical_product_manager,Prioritization,core
+technical_product_manager,SQL,nice to have
+technical_product_manager,Agile / Scrum,nice to have
+technical_product_manager,Stakeholder management,nice to have
+technical_product_manager,Customer discovery,nice to have
+technical_product_manager,Distributed systems,nice to have
+technical_product_manager,Jira,nice to have
+customer_success_manager,Relationship management,core
+customer_success_manager,Customer onboarding,core
+customer_success_manager,Retention and churn,core
+customer_success_manager,QBRs,core
+customer_success_manager,Renewals and expansion,core
+customer_success_manager,Voice of the customer,core
+customer_success_manager,Customer success platforms (Gainsight),nice to have
+customer_success_manager,Salesforce,nice to have
+customer_success_manager,B2B SaaS,nice to have
+customer_success_manager,Product demos,nice to have
+customer_success_manager,Stakeholder management,nice to have
+customer_success_manager,NPS / CSAT,nice to have
+solutions_engineer,Product demos,core
+solutions_engineer,Discovery calls,core
+solutions_engineer,API design,core
+solutions_engineer,System design,core
+solutions_engineer,RFPs,core
+solutions_engineer,Client-facing consulting,core
+solutions_engineer,SQL,nice to have
+solutions_engineer,Python,nice to have
+solutions_engineer,AWS,nice to have
+solutions_engineer,Enterprise sales,nice to have
+solutions_engineer,Presenting to executives,nice to have
+solutions_engineer,Salesforce,nice to have
+support_engineer,Troubleshooting,core
+support_engineer,Technical support and escalations,core
+support_engineer,SQL,core
+support_engineer,"Ticketing (Zendesk, Intercom)",core
+support_engineer,Linux,core
+support_engineer,REST APIs,core
+support_engineer,"Scripting (Bash, PowerShell)",nice to have
+support_engineer,Python,nice to have
+support_engineer,Knowledge base,nice to have
+support_engineer,"Observability (Datadog, Prometheus)",nice to have
+support_engineer,SLAs,nice to have
+support_engineer,AWS,nice to have
+social_media_manager,Social media,core
+social_media_manager,Community building,core
+social_media_manager,Content marketing,core
+social_media_manager,Copywriting,core
+social_media_manager,Event marketing,core
+social_media_manager,Brand strategy,core
+social_media_manager,Video production,nice to have
+social_media_manager,Paid social,nice to have
+social_media_manager,Google Analytics,nice to have
+social_media_manager,Public relations,nice to have
+social_media_manager,Adobe Creative Suite,nice to have
+social_media_manager,Voice of the customer,nice to have
+analytics_engineer,SQL,core
+analytics_engineer,dbt,core
+analytics_engineer,Data modeling,core
+analytics_engineer,Data warehousing,core
+analytics_engineer,Git,core
+analytics_engineer,ETL / data pipelines,core
+analytics_engineer,Python,nice to have
+analytics_engineer,Snowflake,nice to have
+analytics_engineer,BigQuery,nice to have
+analytics_engineer,Airflow,nice to have
+analytics_engineer,Looker,nice to have
+analytics_engineer,Data governance,nice to have
+data_engineer,SQL,core
+data_engineer,Python,core
+data_engineer,ETL / data pipelines,core
+data_engineer,Spark,core
+data_engineer,Airflow,core
+data_engineer,Data modeling,core
+data_engineer,Kafka,nice to have
+data_engineer,Snowflake,nice to have
+data_engineer,Databricks,nice to have
+data_engineer,AWS,nice to have
+data_engineer,Data warehousing,nice to have
+data_engineer,Scala,nice to have
+ml_engineer,Python,core
+ml_engineer,Machine learning,core
+ml_engineer,MLOps,core
+ml_engineer,PyTorch,core
+ml_engineer,System design,core
+ml_engineer,Docker,core
+ml_engineer,LLMs / GenAI,nice to have
+ml_engineer,TensorFlow,nice to have
+ml_engineer,Kubernetes,nice to have
+ml_engineer,AWS,nice to have
+ml_engineer,Deep learning,nice to have
+ml_engineer,Spark,nice to have
+research_scientist,Deep learning,core
+research_scientist,Machine learning,core
+research_scientist,PyTorch,core
+research_scientist,Python,core
+research_scientist,Research publications,core
+research_scientist,Statistics,core
+research_scientist,LLMs / GenAI,nice to have
+research_scientist,NLP,nice to have
+research_scientist,Computer vision,nice to have
+research_scientist,Hugging Face,nice to have
+research_scientist,NumPy,nice to have
+research_scientist,C++,nice to have
+data_scientist,Python,core
+data_scientist,SQL,core
+data_scientist,Statistics,core
+data_scientist,Machine learning,core
+data_scientist,A/B testing,core
+data_scientist,pandas,core
+data_scientist,Causal inference,nice to have
+data_scientist,scikit-learn,nice to have
+data_scientist,Forecasting,nice to have
+data_scientist,Data visualization,nice to have
+data_scientist,LLMs / GenAI,nice to have
+data_scientist,Spark,nice to have
+product_analyst,SQL,core
+product_analyst,A/B testing,core
+product_analyst,"Product analytics (Amplitude, Mixpanel)",core
+product_analyst,Data visualization,core
+product_analyst,Statistics,core
+product_analyst,Stakeholder management,core
+product_analyst,Python,nice to have
+product_analyst,Tableau,nice to have
+product_analyst,Looker,nice to have
+product_analyst,Excel,nice to have
+product_analyst,Customer discovery,nice to have
+product_analyst,dbt,nice to have
+data_analyst,SQL,core
+data_analyst,Excel,core
+data_analyst,Data visualization,core
+data_analyst,Tableau,core
+data_analyst,Statistics,core
+data_analyst,Stakeholder management,core
+data_analyst,Python,nice to have
+data_analyst,Power BI,nice to have
+data_analyst,Looker,nice to have
+data_analyst,A/B testing,nice to have
+data_analyst,dbt,nice to have
+data_analyst,Google Sheets,nice to have
+database_administrator,SQL,core
+database_administrator,PostgreSQL,core
+database_administrator,MySQL,core
+database_administrator,Database administration and tuning,core
+database_administrator,Linux,core
+database_administrator,Data modeling,core
+database_administrator,AWS,nice to have
+database_administrator,"Scripting (Bash, PowerShell)",nice to have
+database_administrator,MongoDB,nice to have
+database_administrator,Redis,nice to have
+database_administrator,"Observability (Datadog, Prometheus)",nice to have
+database_administrator,Infrastructure as code (Terraform),nice to have
+security_engineer,Application security,core
+security_engineer,Cloud security,core
+security_engineer,Threat modeling,core
+security_engineer,Vulnerability management,core
+security_engineer,Identity and access management,core
+security_engineer,Python,core
+security_engineer,Penetration testing,nice to have
+security_engineer,Infrastructure as code (Terraform),nice to have
+security_engineer,Kubernetes,nice to have
+security_engineer,Encryption and PKI,nice to have
+security_engineer,Incident response,nice to have
+security_engineer,AWS,nice to have
+security_analyst,SIEM (Splunk),core
+security_analyst,Incident response,core
+security_analyst,Vulnerability management,core
+security_analyst,Network security,core
+security_analyst,Endpoint security,core
+security_analyst,"Scripting (Bash, PowerShell)",core
+security_analyst,Threat modeling,nice to have
+security_analyst,Python,nice to have
+security_analyst,Cloud security,nice to have
+security_analyst,Identity and access management,nice to have
+security_analyst,"Security frameworks (NIST, FedRAMP)",nice to have
+security_analyst,Linux,nice to have
+grc_analyst,SOC 2,core
+grc_analyst,ISO 27001,core
+grc_analyst,Risk management,core
+grc_analyst,"Security frameworks (NIST, FedRAMP)",core
+grc_analyst,Audit,core
+grc_analyst,Regulatory compliance,core
+grc_analyst,"Privacy regulation (GDPR, CCPA)",nice to have
+grc_analyst,Vendor management,nice to have
+grc_analyst,Identity and access management,nice to have
+grc_analyst,Project / program management,nice to have
+grc_analyst,Internal controls (SOX),nice to have
+grc_analyst,Communication,nice to have
+site_reliability_engineer,"Observability (Datadog, Prometheus)",core
+site_reliability_engineer,On-call and incident management,core
+site_reliability_engineer,Kubernetes,core
+site_reliability_engineer,Linux,core
+site_reliability_engineer,Infrastructure as code (Terraform),core
+site_reliability_engineer,Distributed systems,core
+site_reliability_engineer,Go,nice to have
+site_reliability_engineer,Python,nice to have
+site_reliability_engineer,AWS,nice to have
+site_reliability_engineer,CI/CD,nice to have
+site_reliability_engineer,Networking,nice to have
+site_reliability_engineer,Performance testing,nice to have
+devops_engineer,CI/CD,core
+devops_engineer,Infrastructure as code (Terraform),core
+devops_engineer,Kubernetes,core
+devops_engineer,Docker,core
+devops_engineer,AWS,core
+devops_engineer,Linux,core
+devops_engineer,"Observability (Datadog, Prometheus)",nice to have
+devops_engineer,Python,nice to have
+devops_engineer,Go,nice to have
+devops_engineer,Configuration management (Ansible),nice to have
+devops_engineer,"Scripting (Bash, PowerShell)",nice to have
+devops_engineer,GCP,nice to have
+cloud_engineer,AWS,core
+cloud_engineer,Infrastructure as code (Terraform),core
+cloud_engineer,Networking,core
+cloud_engineer,Identity and access management,core
+cloud_engineer,Linux,core
+cloud_engineer,Serverless,core
+cloud_engineer,Azure,nice to have
+cloud_engineer,GCP,nice to have
+cloud_engineer,Kubernetes,nice to have
+cloud_engineer,Cloud cost management,nice to have
+cloud_engineer,Cloud security,nice to have
+cloud_engineer,Python,nice to have
+qa_engineer,"Test automation (Selenium, Cypress, Playwright)",core
+qa_engineer,Test planning and regression,core
+qa_engineer,Automated testing,core
+qa_engineer,Performance testing,core
+qa_engineer,Jira,core
+qa_engineer,CI/CD,core
+qa_engineer,Python,nice to have
+qa_engineer,Java,nice to have
+qa_engineer,JavaScript,nice to have
+qa_engineer,SQL,nice to have
+qa_engineer,REST APIs,nice to have
+qa_engineer,Agile / Scrum,nice to have
+embedded_engineer,C++,core
+embedded_engineer,Embedded systems,core
+embedded_engineer,Linux,core
+embedded_engineer,"Hardware design (PCB, FPGA)",core
+embedded_engineer,Python,core
+embedded_engineer,Git,core
+embedded_engineer,Rust,nice to have
+embedded_engineer,Automated testing,nice to have
+embedded_engineer,Networking,nice to have
+embedded_engineer,"Scripting (Bash, PowerShell)",nice to have
+embedded_engineer,CI/CD,nice to have
+embedded_engineer,Encryption and PKI,nice to have
+hardware_engineer,"Hardware design (PCB, FPGA)",core
+hardware_engineer,Embedded systems,core
+hardware_engineer,C++,core
+hardware_engineer,Python,core
+hardware_engineer,Test planning and regression,core
+hardware_engineer,Technical writing,core
+hardware_engineer,"Scripting (Bash, PowerShell)",nice to have
+hardware_engineer,Linux,nice to have
+hardware_engineer,Vendor management,nice to have
+hardware_engineer,Project / program management,nice to have
+hardware_engineer,Git,nice to have
+hardware_engineer,Performance testing,nice to have
+mobile_engineer,iOS,core
+mobile_engineer,Android,core
+mobile_engineer,Swift,core
+mobile_engineer,Kotlin,core
+mobile_engineer,REST APIs,core
+mobile_engineer,App store release,core
+mobile_engineer,React Native,nice to have
+mobile_engineer,Flutter,nice to have
+mobile_engineer,Automated testing,nice to have
+mobile_engineer,GraphQL,nice to have
+mobile_engineer,CI/CD,nice to have
+mobile_engineer,Accessibility,nice to have
+frontend_engineer,JavaScript,core
+frontend_engineer,TypeScript,core
+frontend_engineer,React,core
+frontend_engineer,HTML / CSS,core
+frontend_engineer,Accessibility,core
+frontend_engineer,Automated testing,core
+frontend_engineer,Next.js,nice to have
+frontend_engineer,Web performance,nice to have
+frontend_engineer,GraphQL,nice to have
+frontend_engineer,Design systems,nice to have
+frontend_engineer,Vue,nice to have
+frontend_engineer,Node.js,nice to have
+backend_engineer,REST APIs,core
+backend_engineer,System design,core
+backend_engineer,PostgreSQL,core
+backend_engineer,Distributed systems,core
+backend_engineer,Java,core
+backend_engineer,Automated testing,core
+backend_engineer,Go,nice to have
+backend_engineer,Python,nice to have
+backend_engineer,Kafka,nice to have
+backend_engineer,Redis,nice to have
+backend_engineer,Microservices,nice to have
+backend_engineer,AWS,nice to have
+fullstack_engineer,JavaScript,core
+fullstack_engineer,TypeScript,core
+fullstack_engineer,React,core
+fullstack_engineer,Node.js,core
+fullstack_engineer,REST APIs,core
+fullstack_engineer,PostgreSQL,core
+fullstack_engineer,Python,nice to have
+fullstack_engineer,AWS,nice to have
+fullstack_engineer,GraphQL,nice to have
+fullstack_engineer,Docker,nice to have
+fullstack_engineer,Automated testing,nice to have
+fullstack_engineer,System design,nice to have
+technical_writer,Technical writing,core
+technical_writer,API design,core
+technical_writer,Git,core
+technical_writer,Information architecture,core
+technical_writer,UX writing,core
+technical_writer,Stakeholder management,core
+technical_writer,HTML / CSS,nice to have
+technical_writer,REST APIs,nice to have
+technical_writer,Python,nice to have
+technical_writer,Knowledge base,nice to have
+technical_writer,Communication,nice to have
+technical_writer,Agile / Scrum,nice to have
+software_engineer,Data structures and algorithms,core
+software_engineer,System design,core
+software_engineer,Automated testing,core
+software_engineer,Git,core
+software_engineer,Code review,core
+software_engineer,Python,core
+software_engineer,Java,nice to have
+software_engineer,Go,nice to have
+software_engineer,TypeScript,nice to have
+software_engineer,Distributed systems,nice to have
+software_engineer,AWS,nice to have
+software_engineer,CI/CD,nice to have
+product_manager,Product strategy,core
+product_manager,Roadmapping,core
+product_manager,"Product requirements (PRDs, user stories)",core
+product_manager,Prioritization,core
+product_manager,Customer discovery,core
+product_manager,Stakeholder management,core
+product_manager,SQL,nice to have
+product_manager,A/B testing,nice to have
+product_manager,"Product analytics (Amplitude, Mixpanel)",nice to have
+product_manager,Go-to-market,nice to have
+product_manager,Agile / Scrum,nice to have
+product_manager,OKRs,nice to have
+program_manager,Project / program management,core
+program_manager,Stakeholder management,core
+program_manager,Cross-functional leadership,core
+program_manager,Risk management,core
+program_manager,Communication,core
+program_manager,OKRs,core
+program_manager,Process improvement,nice to have
+program_manager,Change management,nice to have
+program_manager,Jira,nice to have
+program_manager,Budgeting and planning,nice to have
+program_manager,Presenting to executives,nice to have
+program_manager,Vendor management,nice to have
+project_manager,Project / program management,core
+project_manager,Agile / Scrum,core
+project_manager,Stakeholder management,core
+project_manager,Risk management,core
+project_manager,Jira,core
+project_manager,Communication,core
+project_manager,Budgeting and planning,nice to have
+project_manager,Confluence,nice to have
+project_manager,Vendor management,nice to have
+project_manager,Process improvement,nice to have
+project_manager,Change management,nice to have
+project_manager,Client-facing consulting,nice to have
+ux_researcher,User research,core
+ux_researcher,Usability testing,core
+ux_researcher,Research methods,core
+ux_researcher,Survey design,core
+ux_researcher,Journey mapping,core
+ux_researcher,Stakeholder management,core
+ux_researcher,Statistics,nice to have
+ux_researcher,Figma,nice to have
+ux_researcher,Customer discovery,nice to have
+ux_researcher,Presenting to executives,nice to have
+ux_researcher,"Product analytics (Amplitude, Mixpanel)",nice to have
+ux_researcher,SQL,nice to have
+content_designer,UX writing,core
+content_designer,Information architecture,core
+content_designer,Figma,core
+content_designer,Communication,core
+content_designer,Design systems,core
+content_designer,Usability testing,core
+content_designer,Copywriting,nice to have
+content_designer,Accessibility,nice to have
+content_designer,User research,nice to have
+content_designer,Positioning and messaging,nice to have
+content_designer,Journey mapping,nice to have
+content_designer,Technical writing,nice to have
+product_designer,Figma,core
+product_designer,Interaction design,core
+product_designer,Prototyping,core
+product_designer,Wireframing,core
+product_designer,Design systems,core
+product_designer,Usability testing,core
+product_designer,User research,nice to have
+product_designer,Visual design,nice to have
+product_designer,Information architecture,nice to have
+product_designer,Accessibility,nice to have
+product_designer,Journey mapping,nice to have
+product_designer,HTML / CSS,nice to have
+visual_designer,Visual design,core
+visual_designer,Adobe Creative Suite,core
+visual_designer,Typography,core
+visual_designer,Brand identity,core
+visual_designer,Figma,core
+visual_designer,Illustration,core
+visual_designer,Motion design,nice to have
+visual_designer,Design systems,nice to have
+visual_designer,Video production,nice to have
+visual_designer,Prototyping,nice to have
+visual_designer,Social media,nice to have
+visual_designer,HTML / CSS,nice to have
+it_manager,People management,core
+it_manager,Vendor management,core
+it_manager,Identity and access management,core
+it_manager,Budgeting and planning,core
+it_manager,ITSM / ITIL (ServiceNow),core
+it_manager,Google Workspace / M365,core
+it_manager,SOC 2,nice to have
+it_manager,"Device management (Jamf, Intune)",nice to have
+it_manager,Networking,nice to have
+it_manager,Project / program management,nice to have
+it_manager,SaaS app administration,nice to have
+it_manager,Okta,nice to have
+network_engineer,Networking,core
+network_engineer,Network security,core
+network_engineer,Linux,core
+network_engineer,"Scripting (Bash, PowerShell)",core
+network_engineer,"Observability (Datadog, Prometheus)",core
+network_engineer,Troubleshooting,core
+network_engineer,AWS,nice to have
+network_engineer,Infrastructure as code (Terraform),nice to have
+network_engineer,Python,nice to have
+network_engineer,On-call and incident management,nice to have
+network_engineer,Cloud security,nice to have
+network_engineer,Vendor management,nice to have
+systems_administrator,Okta,core
+systems_administrator,Google Workspace / M365,core
+systems_administrator,"Device management (Jamf, Intune)",core
+systems_administrator,SaaS app administration,core
+systems_administrator,"Scripting (Bash, PowerShell)",core
+systems_administrator,Identity and access management,core
+systems_administrator,Active Directory,nice to have
+systems_administrator,Networking,nice to have
+systems_administrator,macOS / Windows administration,nice to have
+systems_administrator,Linux,nice to have
+systems_administrator,ITSM / ITIL (ServiceNow),nice to have
+systems_administrator,SOC 2,nice to have
+it_support,Help desk support,core
+it_support,Troubleshooting,core
+it_support,"Device management (Jamf, Intune)",core
+it_support,Google Workspace / M365,core
+it_support,Hardware provisioning,core
+it_support,macOS / Windows administration,core
+it_support,Okta,nice to have
+it_support,Active Directory,nice to have
+it_support,ITSM / ITIL (ServiceNow),nice to have
+it_support,Networking,nice to have
+it_support,"Scripting (Bash, PowerShell)",nice to have
+it_support,Knowledge base,nice to have
+sales_manager,People management,core
+sales_manager,Pipeline management,core
+sales_manager,Forecasting,core
+sales_manager,Quota attainment,core
+sales_manager,Salesforce,core
+sales_manager,Coaching,core
+sales_manager,"Sales methodology (MEDDIC, Challenger)",nice to have
+sales_manager,Sales compensation plans,nice to have
+sales_manager,Enterprise sales,nice to have
+sales_manager,Account and territory planning,nice to have
+sales_manager,Sales enablement,nice to have
+sales_manager,Negotiation,nice to have
+sales_operations,RevOps / sales ops,core
+sales_operations,Salesforce,core
+sales_operations,Forecasting,core
+sales_operations,Sales compensation plans,core
+sales_operations,Excel,core
+sales_operations,Data visualization,core
+sales_operations,SQL,nice to have
+sales_operations,Account and territory planning,nice to have
+sales_operations,Process improvement,nice to have
+sales_operations,Stakeholder management,nice to have
+sales_operations,"Marketing automation (HubSpot, Marketo)",nice to have
+sales_operations,"Sales engagement (Outreach, Salesloft, Gong)",nice to have
+sales_development_rep,Prospecting,core
+sales_development_rep,Cold outreach,core
+sales_development_rep,Lead qualification,core
+sales_development_rep,Salesforce,core
+sales_development_rep,"Sales engagement (Outreach, Salesloft, Gong)",core
+sales_development_rep,Communication,core
+sales_development_rep,Discovery calls,nice to have
+sales_development_rep,B2B SaaS,nice to have
+sales_development_rep,CRM,nice to have
+sales_development_rep,Pipeline management,nice to have
+sales_development_rep,Negotiation,nice to have
+sales_development_rep,Market research,nice to have
+account_manager,Relationship management,core
+account_manager,Renewals and expansion,core
+account_manager,Account and territory planning,core
+account_manager,Negotiation,core
+account_manager,Salesforce,core
+account_manager,QBRs,core
+account_manager,Product demos,nice to have
+account_manager,Forecasting,nice to have
+account_manager,B2B SaaS,nice to have
+account_manager,Retention and churn,nice to have
+account_manager,Stakeholder management,nice to have
+account_manager,Pipeline management,nice to have
+partnerships_manager,Partner and channel management,core
+partnerships_manager,Negotiation,core
+partnerships_manager,Relationship management,core
+partnerships_manager,Go-to-market,core
+partnerships_manager,Pipeline management,core
+partnerships_manager,Stakeholder management,core
+partnerships_manager,Contract drafting and review,nice to have
+partnerships_manager,Enterprise sales,nice to have
+partnerships_manager,Salesforce,nice to have
+partnerships_manager,Market research,nice to have
+partnerships_manager,Presenting to executives,nice to have
+partnerships_manager,B2B SaaS,nice to have
+account_executive,Pipeline management,core
+account_executive,Discovery calls,core
+account_executive,Product demos,core
+account_executive,Quota attainment,core
+account_executive,Negotiation,core
+account_executive,Salesforce,core
+account_executive,"Sales methodology (MEDDIC, Challenger)",nice to have
+account_executive,Enterprise sales,nice to have
+account_executive,B2B SaaS,nice to have
+account_executive,Prospecting,nice to have
+account_executive,Forecasting,nice to have
+account_executive,RFPs,nice to have
+marketing_operations,"Marketing automation (HubSpot, Marketo)",core
+marketing_operations,Salesforce,core
+marketing_operations,Marketing attribution,core
+marketing_operations,Lead qualification,core
+marketing_operations,Data visualization,core
+marketing_operations,Process improvement,core
+marketing_operations,SQL,nice to have
+marketing_operations,Email marketing,nice to have
+marketing_operations,Google Analytics,nice to have
+marketing_operations,Excel,nice to have
+marketing_operations,Segmentation and personas,nice to have
+marketing_operations,RevOps / sales ops,nice to have
+growth_marketing_manager,Paid search (SEM),core
+growth_marketing_manager,Paid social,core
+growth_marketing_manager,Conversion rate optimization,core
+growth_marketing_manager,A/B testing,core
+growth_marketing_manager,Marketing attribution,core
+growth_marketing_manager,Google Analytics,core
+growth_marketing_manager,Email marketing,nice to have
+growth_marketing_manager,SQL,nice to have
+growth_marketing_manager,SEO,nice to have
+growth_marketing_manager,"Marketing automation (HubSpot, Marketo)",nice to have
+growth_marketing_manager,Demand generation,nice to have
+growth_marketing_manager,Segmentation and personas,nice to have
+content_marketing_manager,Content marketing,core
+content_marketing_manager,Copywriting,core
+content_marketing_manager,SEO,core
+content_marketing_manager,Social media,core
+content_marketing_manager,Positioning and messaging,core
+content_marketing_manager,Project / program management,core
+content_marketing_manager,Email marketing,nice to have
+content_marketing_manager,Google Analytics,nice to have
+content_marketing_manager,Video production,nice to have
+content_marketing_manager,Public relations,nice to have
+content_marketing_manager,Brand strategy,nice to have
+content_marketing_manager,Market research,nice to have
+seo_specialist,SEO,core
+seo_specialist,Google Analytics,core
+seo_specialist,Content marketing,core
+seo_specialist,HTML / CSS,core
+seo_specialist,Conversion rate optimization,core
+seo_specialist,Copywriting,core
+seo_specialist,Paid search (SEM),nice to have
+seo_specialist,Data visualization,nice to have
+seo_specialist,Web performance,nice to have
+seo_specialist,Excel,nice to have
+seo_specialist,SQL,nice to have
+seo_specialist,Market research,nice to have
+communications_manager,Public relations,core
+communications_manager,Internal and executive comms,core
+communications_manager,Copywriting,core
+communications_manager,Positioning and messaging,core
+communications_manager,Stakeholder management,core
+communications_manager,Social media,core
+communications_manager,Brand strategy,nice to have
+communications_manager,Event marketing,nice to have
+communications_manager,Content marketing,nice to have
+communications_manager,Presenting to executives,nice to have
+communications_manager,Change management,nice to have
+communications_manager,Communication,nice to have
+marketing_manager,Demand generation,core
+marketing_manager,Brand strategy,core
+marketing_manager,Budgeting and planning,core
+marketing_manager,Marketing attribution,core
+marketing_manager,Go-to-market,core
+marketing_manager,Positioning and messaging,core
+marketing_manager,Event marketing,nice to have
+marketing_manager,Account-based marketing,nice to have
+marketing_manager,Content marketing,nice to have
+marketing_manager,People management,nice to have
+marketing_manager,"Marketing automation (HubSpot, Marketo)",nice to have
+marketing_manager,Presenting to executives,nice to have
+implementation_manager,Customer onboarding,core
+implementation_manager,Project / program management,core
+implementation_manager,Client-facing consulting,core
+implementation_manager,Stakeholder management,core
+implementation_manager,Customer training,core
+implementation_manager,Troubleshooting,core
+implementation_manager,SQL,nice to have
+implementation_manager,REST APIs,nice to have
+implementation_manager,"Product requirements (PRDs, user stories)",nice to have
+implementation_manager,B2B SaaS,nice to have
+implementation_manager,Salesforce,nice to have
+implementation_manager,Process improvement,nice to have
+support_specialist,"Ticketing (Zendesk, Intercom)",core
+support_specialist,Troubleshooting,core
+support_specialist,Communication,core
+support_specialist,Knowledge base,core
+support_specialist,SLAs,core
+support_specialist,NPS / CSAT,core
+support_specialist,Technical support and escalations,nice to have
+support_specialist,Voice of the customer,nice to have
+support_specialist,Salesforce,nice to have
+support_specialist,Process improvement,nice to have
+support_specialist,Customer training,nice to have
+support_specialist,SQL,nice to have
+chief_of_staff,Strategic planning,core
+chief_of_staff,OKRs,core
+chief_of_staff,Cross-functional leadership,core
+chief_of_staff,Presenting to executives,core
+chief_of_staff,Project / program management,core
+chief_of_staff,Stakeholder management,core
+chief_of_staff,Financial modeling,nice to have
+chief_of_staff,Board and investor reporting,nice to have
+chief_of_staff,Communication,nice to have
+chief_of_staff,Change management,nice to have
+chief_of_staff,Market research,nice to have
+chief_of_staff,Budgeting and planning,nice to have
+business_operations,Financial modeling,core
+business_operations,SQL,core
+business_operations,Strategic planning,core
+business_operations,Excel,core
+business_operations,Presenting to executives,core
+business_operations,OKRs,core
+business_operations,Data visualization,nice to have
+business_operations,Market research,nice to have
+business_operations,Process improvement,nice to have
+business_operations,Stakeholder management,nice to have
+business_operations,"SaaS metrics (ARR, CAC, LTV)",nice to have
+business_operations,Pricing and packaging,nice to have
+business_analyst,"Product requirements (PRDs, user stories)",core
+business_analyst,SQL,core
+business_analyst,Excel,core
+business_analyst,Process improvement,core
+business_analyst,Stakeholder management,core
+business_analyst,Data visualization,core
+business_analyst,Jira,nice to have
+business_analyst,Agile / Scrum,nice to have
+business_analyst,Tableau,nice to have
+business_analyst,Salesforce,nice to have
+business_analyst,"ERP (NetSuite, SAP)",nice to have
+business_analyst,Project / program management,nice to have
+procurement_specialist,Procurement,core
+procurement_specialist,Vendor management,core
+procurement_specialist,Negotiation,core
+procurement_specialist,Contract drafting and review,core
+procurement_specialist,Budgeting and planning,core
+procurement_specialist,"ERP (NetSuite, SAP)",core
+procurement_specialist,Excel,nice to have
+procurement_specialist,Risk management,nice to have
+procurement_specialist,Process improvement,nice to have
+procurement_specialist,Stakeholder management,nice to have
+procurement_specialist,SOC 2,nice to have
+procurement_specialist,"Contract lifecycle (Ironclad, DocuSign)",nice to have
+operations_manager,Process improvement,core
+operations_manager,Project / program management,core
+operations_manager,Vendor management,core
+operations_manager,Excel,core
+operations_manager,People management,core
+operations_manager,Budgeting and planning,core
+operations_manager,SQL,nice to have
+operations_manager,Data visualization,nice to have
+operations_manager,OKRs,nice to have
+operations_manager,Change management,nice to have
+operations_manager,Stakeholder management,nice to have
+operations_manager,Risk management,nice to have
+accountant,GAAP / IFRS,core
+accountant,Month-end close,core
+accountant,"ERP (NetSuite, SAP)",core
+accountant,Excel,core
+accountant,AP / AR,core
+accountant,Revenue recognition,core
+accountant,Audit,nice to have
+accountant,Internal controls (SOX),nice to have
+accountant,Tax,nice to have
+accountant,Payroll,nice to have
+accountant,Treasury,nice to have
+accountant,SEC reporting,nice to have
+financial_analyst,Financial modeling,core
+financial_analyst,Budgeting and planning,core
+financial_analyst,Forecasting,core
+financial_analyst,Excel,core
+financial_analyst,Variance analysis,core
+financial_analyst,"SaaS metrics (ARR, CAC, LTV)",core
+financial_analyst,SQL,nice to have
+financial_analyst,"ERP (NetSuite, SAP)",nice to have
+financial_analyst,Board and investor reporting,nice to have
+financial_analyst,Data visualization,nice to have
+financial_analyst,Presenting to executives,nice to have
+financial_analyst,Stakeholder management,nice to have
+recruiter,Full-cycle recruiting,core
+recruiter,Candidate sourcing,core
+recruiter,"ATS (Greenhouse, Lever)",core
+recruiter,Interview process design,core
+recruiter,Offer negotiation,core
+recruiter,Stakeholder management,core
+recruiter,LinkedIn Recruiter,nice to have
+recruiter,Employer branding,nice to have
+recruiter,DEI programs,nice to have
+recruiter,Compensation and leveling,nice to have
+recruiter,Employment law,nice to have
+recruiter,"HRIS (Workday, Rippling)",nice to have
+recruiter,Communication,nice to have
+total_rewards,Compensation and leveling,core
+total_rewards,Benefits administration,core
+total_rewards,Excel,core
+total_rewards,Equity administration,core
+total_rewards,Employment law,core
+total_rewards,"HRIS (Workday, Rippling)",core
+total_rewards,People analytics,nice to have
+total_rewards,Payroll,nice to have
+total_rewards,Budgeting and planning,nice to have
+total_rewards,SQL,nice to have
+total_rewards,Vendor management,nice to have
+total_rewards,Presenting to executives,nice to have
+learning_development,Training and curriculum design,core
+learning_development,Coaching,core
+learning_development,Project / program management,core
+learning_development,Presenting to executives,core
+learning_development,Stakeholder management,core
+learning_development,Employee onboarding,core
+learning_development,Sales enablement,nice to have
+learning_development,Performance management,nice to have
+learning_development,Video production,nice to have
+learning_development,Survey design,nice to have
+learning_development,Change management,nice to have
+learning_development,People analytics,nice to have
+people_operations,"HRIS (Workday, Rippling)",core
+people_operations,Employee onboarding,core
+people_operations,Benefits administration,core
+people_operations,Payroll,core
+people_operations,Process improvement,core
+people_operations,Employment law,core
+people_operations,People analytics,nice to have
+people_operations,Excel,nice to have
+people_operations,SaaS app administration,nice to have
+people_operations,Compensation and leveling,nice to have
+people_operations,Knowledge base,nice to have
+people_operations,Vendor management,nice to have
+hr_business_partner,Employee relations,core
+hr_business_partner,Performance management,core
+hr_business_partner,Coaching,core
+hr_business_partner,Employment law,core
+hr_business_partner,Org design and workforce planning,core
+hr_business_partner,Change management,core
+hr_business_partner,Compensation and leveling,nice to have
+hr_business_partner,DEI programs,nice to have
+hr_business_partner,Employee engagement,nice to have
+hr_business_partner,People analytics,nice to have
+hr_business_partner,Stakeholder management,nice to have
+hr_business_partner,"HRIS (Workday, Rippling)",nice to have
+paralegal,Contract drafting and review,core
+paralegal,"Contract lifecycle (Ironclad, DocuSign)",core
+paralegal,Corporate governance,core
+paralegal,Legal research,core
+paralegal,Process improvement,core
+paralegal,Equity administration,core
+paralegal,"Privacy regulation (GDPR, CCPA)",nice to have
+paralegal,Intellectual property,nice to have
+paralegal,Vendor management,nice to have
+paralegal,Excel,nice to have
+paralegal,Regulatory compliance,nice to have
+paralegal,Knowledge base,nice to have
+corporate_counsel,Contract drafting and review,core
+corporate_counsel,Negotiation,core
+corporate_counsel,"Privacy regulation (GDPR, CCPA)",core
+corporate_counsel,Regulatory compliance,core
+corporate_counsel,Intellectual property,core
+corporate_counsel,Corporate governance,core
+corporate_counsel,Employment law,nice to have
+corporate_counsel,Litigation,nice to have
+corporate_counsel,M&A and due diligence,nice to have
+corporate_counsel,Open-source licensing,nice to have
+corporate_counsel,Risk management,nice to have
+corporate_counsel,Stakeholder management,nice to have

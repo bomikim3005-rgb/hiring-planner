@@ -1,0 +1,280 @@
+skill,skill_group,pattern
+SQL,language,\bsql\b
+Python,language,\bpython\b
+R,language,\br\b[^&'-]
+Excel,tool,\bexcel\b
+Tableau,BI,\btableau\b
+Power BI,BI,\bpower ?bi\b
+Looker,BI,\blooker\b
+dbt,data stack,\bdbt\b
+Airflow,data stack,\bairflow\b
+Spark,data stack,\b(py)?spark\b
+Snowflake,data stack,\bsnowflake\b
+BigQuery,data stack,\bbig ?query\b
+Databricks,data stack,\bdatabricks\b
+AWS,cloud,\baws\b|amazon web services
+GCP,cloud,\bgcp\b|google cloud
+Statistics,method,\bstatistic
+A/B testing,method,\ba/?b test|\bexperimentation\b
+Machine learning,method,machine learning|\bml\b
+LLMs / GenAI,method,\bllms?\b|generative ai|\bgenai\b
+pandas,library,\bpandas\b
+scikit-learn,library,scikit|sklearn
+PyTorch,library,\bpytorch\b
+Git,tool,\bgit\b|github
+Java,language,\bjava\b
+JavaScript,language,\bjavascript\b|\becmascript\b|\bes6\b
+TypeScript,language,\btypescript\b
+Go,language,"\bgolang\b|, go\b|\bgo, |\bgo/"
+C++,language,c\+\+|\bcpp\b
+C#,language,\bc#
+Rust,language,\brust\b
+Kotlin,language,\bkotlin\b
+Swift,language,\bswift(ui)?\b
+Scala,language,\bscala\b
+Ruby,language,\bruby\b|\brails\b
+PHP,language,\bphp\b
+HTML / CSS,language,\bhtml5?\b|\bcss3?\b|\bsass\b|tailwind
+"Scripting (Bash, PowerShell)",language,\bbash\b|powershell|shell script
+React,frontend,\breact(\.js|js)?\b
+Angular,frontend,\bangular
+Vue,frontend,\bvue(\.js|js)?\b
+Next.js,frontend,next\.?js
+Accessibility,frontend,accessibility|\bwcag\b|\ba11y\b
+Web performance,frontend,web performance|core web vitals|page speed|lighthouse
+Node.js,backend,node\.?js
+Django,backend,\bdjango\b
+Flask / FastAPI,backend,\bflask\b|fastapi
+Spring,backend,spring boot|spring framework
+.NET,backend,\.net\b|dotnet
+REST APIs,backend,\brestful\b|\brest apis?\b|\brest services
+GraphQL,backend,graphql
+gRPC,backend,\bgrpc\b|protobuf|protocol buffers
+API design,backend,api design|designing apis|openapi|swagger
+Microservices,backend,micro-?services
+Distributed systems,backend,distributed systems?
+System design,backend,system design|systems design|software architecture
+Data structures and algorithms,backend,data structures|algorithms
+PostgreSQL,backend,postgres
+MySQL,backend,\bmysql\b
+MongoDB,backend,\bmongo(db)?\b
+Redis,backend,\bredis\b
+Kafka,backend,\bkafka\b
+Elasticsearch,backend,elastic ?search|opensearch
+DynamoDB,backend,dynamo ?db
+"Message queues (RabbitMQ, SQS)",backend,rabbitmq|\bsqs\b|pub/?sub|message queue
+Database administration and tuning,backend,database administration|backup and recovery|replication|query tuning|query optimi
+iOS,mobile,\bios\b
+Android,mobile,\bandroid\b
+React Native,mobile,react native
+Flutter,mobile,\bflutter\b
+App store release,mobile,app store|play store|testflight
+Azure,cloud,\bazure\b
+Docker,infrastructure,\bdocker\b|containeri[sz]
+Kubernetes,infrastructure,kubernetes|\bk8s\b|\beks\b|\bgke\b|\baks\b
+Infrastructure as code (Terraform),infrastructure,terraform|cloudformation|pulumi|infrastructure as code|\biac\b
+CI/CD,infrastructure,ci/cd|continuous integration|continuous delivery|continuous deployment|github actions|jenkins|circleci
+Linux,infrastructure,\blinux\b|\bunix\b
+Configuration management (Ansible),infrastructure,\bansible\b|\bchef\b|\bpuppet\b|saltstack
+"Observability (Datadog, Prometheus)",infrastructure,observability|datadog|prometheus|grafana|new relic|opentelemetry|monitoring
+Networking,infrastructure,tcp/ip|\bdns\b|networking|\bvpns?\b|load balanc|\bbgp\b|routing and switching|cisco
+On-call and incident management,infrastructure,on-?call|incident management|post-?mortem|pagerduty
+Serverless,infrastructure,serverless|aws lambda|lambda functions|cloud functions
+Cloud cost management,infrastructure,finops|cloud cost|cost optimi
+Redshift,data stack,\bredshift\b
+ETL / data pipelines,data stack,\betl\b|\belt\b|data pipelines?
+Data modeling,data stack,data model(l)?ing|dimensional model|star schema|schema design
+Data warehousing,data stack,data warehous|data lake
+Hadoop,data stack,hadoop|\bhive\b
+Data governance,data stack,data governance|data quality|data catalog|data lineage
+Data visualization,BI,data visuali[sz]ation|dashboards?
+Google Sheets,tool,google sheets
+"Product analytics (Amplitude, Mixpanel)",BI,amplitude|mixpanel|heap analytics|\bpendo\b
+Google Analytics,BI,google analytics|\bga4\b
+Deep learning,method,deep learning|neural net
+NLP,method,\bnlp\b|natural language processing
+Computer vision,method,computer vision|image recognition|object detection
+Forecasting,method,forecast
+Causal inference,method,causal inference|econometric|quasi-experiment
+Recommender systems,method,recommend(er|ation) (systems?|engines?)|personali[sz]ation
+Time series,method,time[- ]series
+MLOps,method,mlops|model deployment|model serving|ml pipelines?|feature store
+TensorFlow,library,tensorflow|\bkeras\b
+NumPy,library,\bnumpy\b
+Hugging Face,library,hugging ?face|transformers library
+Research publications,research,publications?|neurips|icml|iclr|cvpr|acl\b|peer-reviewed|\bph\.?d\b
+Automated testing,engineering practice,unit test|integration test|test-driven|\btdd\b|automated test|end-to-end test
+"Test automation (Selenium, Cypress, Playwright)",engineering practice,selenium|cypress|playwright|appium|\bjest\b|pytest
+Performance testing,engineering practice,load test|performance test|jmeter|\bk6\b|gatling
+Test planning and regression,engineering practice,test plans?|test cases|regression test|test strateg
+Code review,engineering practice,code reviews?
+Embedded systems,engineering practice,embedded c|\brtos\b|microcontroller|firmware|bare[- ]metal
+"Hardware design (PCB, FPGA)",engineering practice,\bpcb\b|schematic|circuit design|\basic\b|\bfpga\b|verilog|vhdl
+Technical writing,engineering practice,technical writing|api documentation|developer documentation|docs-as-code|technical documentation
+Application security,security,application security|appsec|owasp|secure code|secure coding
+Cloud security,security,cloud security|cspm
+Penetration testing,security,penetration test|pen ?test|red team|ethical hack
+Threat modeling,security,threat model
+Vulnerability management,security,vulnerabilit
+SIEM (Splunk),security,\bsiem\b|splunk|microsoft sentinel|chronicle
+Incident response,security,incident response|\bdfir\b|forensics
+Identity and access management,security,identity and access|\biam\b|access management|access control|\bsso\b|\bsaml\b
+Encryption and PKI,security,cryptograph|encryption|\bpki\b|key management
+Network security,security,firewall|network security|intrusion detection|zero trust
+Endpoint security,security,endpoint (security|protection|detection)|\bedr\b|crowdstrike
+SOC 2,security,soc ?2
+ISO 27001,security,iso ?27001
+"Security frameworks (NIST, FedRAMP)",security,\bnist\b|fedramp|\bcis\b controls
+Risk management,business,risk assessment|risk management|risk register
+Help desk support,IT,help ?desk|service desk|desktop support|tier 1
+"Device management (Jamf, Intune)",IT,\bjamf\b|intune|\bmdm\b|device management|kandji
+Okta,IT,\bokta\b
+Active Directory,IT,active directory|entra id|azure ad
+Google Workspace / M365,IT,google workspace|g suite|office 365|microsoft 365|\bm365\b
+ITSM / ITIL (ServiceNow),IT,servicenow|\bitsm\b|\bitil\b
+Hardware provisioning,IT,provisioning|laptops?|hardware inventory|asset management
+SaaS app administration,IT,saas (admin|management|applications)|application administration
+macOS / Windows administration,IT,\bmacos\b|windows server|windows administration|\bmac os\b
+Figma,design,\bfigma\b
+Adobe Creative Suite,design,adobe creative|photoshop|illustrator|indesign|after effects|creative cloud
+Prototyping,design,prototyp
+Wireframing,design,wirefram
+User research,design,user research|ux research|user interviews|contextual inquiry
+Usability testing,design,usability
+Interaction design,design,interaction design
+Visual design,design,visual design
+Design systems,design,design systems?
+Information architecture,design,information architecture
+Typography,design,typograph
+Motion design,design,motion design|motion graphics|animation
+Brand identity,design,brand identity|branding|brand guidelines
+Illustration,design,\billustration
+UX writing,design,ux writing|content design|microcopy
+Journey mapping,design,journey map|service design|service blueprint
+Survey design,research,surveys?
+Research methods,research,research design|mixed methods|qualitative research|quantitative research|ethnograph
+Product strategy,product,product strategy|product vision
+Roadmapping,product,roadmap
+"Product requirements (PRDs, user stories)",product,\bprds?\b|product requirements|requirements gathering|user stories|functional specs?
+Prioritization,product,prioriti[sz]
+Go-to-market,product,go-to-market|\bgtm\b|product launch|launch plan
+Agile / Scrum,product,\bagile\b|\bscrum\b|kanban|sprint planning
+Market research,product,market research|competitive analysis|competitive intelligence|market sizing
+Customer discovery,product,customer discovery|customer interviews|problem discovery
+Pricing and packaging,product,pricing|packaging|monetization
+OKRs,business,\bokrs?\b
+Stakeholder management,business,stakeholder
+Cross-functional leadership,business,cross-functional
+Project / program management,business,program management|project management|\bpmp\b|project plans?|delivery management
+People management,business,people management|direct reports|manag(e|ing) (a|the) team|team leadership|lead a team of
+Communication,business,communication skills|written and verbal|verbal and written
+Presenting to executives,business,presentation|public speaking|executive presence|present to (executives|leadership)
+Negotiation,business,negotiat
+Strategic planning,business,strategic planning|strategy development|annual planning|business planning
+Process improvement,business,process improvement|\blean\b|six sigma|operational excellence|streamline processes
+Vendor management,business,vendor management|vendor relationships|suppliers?\b
+Change management,business,change management
+Budgeting and planning,finance,budget|fp&a|financial planning
+Jira,tool,\bjira\b
+Confluence,tool,\bconfluence\b
+Prospecting,sales,prospect
+Cold outreach,sales,cold call|cold email|cold outreach|outbound
+Pipeline management,sales,pipeline (management|generation|building)|build (a|your) pipeline
+Discovery calls,sales,discovery calls?|needs analysis|qualification calls?
+"Sales methodology (MEDDIC, Challenger)",sales,solution selling|consultative selling|value selling|meddic|meddpicc|challenger|spin selling|sandler
+Quota attainment,sales,quota|closing deals|close deals|closed-won
+Enterprise sales,sales,enterprise sales|enterprise accounts|strategic accounts|complex sales
+B2B SaaS,sales,\bb2b\b|\bsaas\b
+Account and territory planning,sales,account plans?|territory plan|account planning
+Renewals and expansion,sales,upsell|cross-sell|renewals?|expansion revenue|net revenue retention
+Product demos,sales,\bdemos?\b|demonstrations
+RFPs,sales,\brfps?\b|\brfis?\b|request for proposal
+Partner and channel management,sales,partner management|channel partners?|alliances|resellers?
+Salesforce,tool,salesforce|\bsfdc\b
+"Sales engagement (Outreach, Salesloft, Gong)",tool,outreach\.io|salesloft|apollo\.io|\bgong\b|sales navigator
+CRM,tool,\bcrm\b
+RevOps / sales ops,sales,revenue operations|revops|sales operations|deal desk|sales ops
+Sales compensation plans,sales,comp plans?|commission|incentive compensation
+Sales enablement,sales,enablement|sales training|sales playbook
+Lead qualification,sales,lead qualification|qualify leads|\bbant\b|inbound leads|\bmqls?\b|sales[- ]qualified
+SEO,marketing,\bseo\b|search engine optimi
+Paid search (SEM),marketing,\bsem\b|paid search|google ads|\bppc\b|adwords
+Paid social,marketing,paid social|facebook ads|meta ads|linkedin ads|tiktok ads
+Content marketing,marketing,content marketing|content strategy|editorial calendar|thought leadership
+Copywriting,marketing,copywrit|copy writing|\bcopy\b for
+Email marketing,marketing,email marketing|email campaigns|lifecycle email|nurture
+"Marketing automation (HubSpot, Marketo)",marketing,marketing automation|marketo|hubspot|pardot|\bbraze\b|iterable|customer\.io
+Demand generation,marketing,demand gen|lead gen|pipeline contribution
+Positioning and messaging,marketing,positioning|messaging framework|value proposition|messaging
+Brand strategy,marketing,brand marketing|brand awareness|brand strategy
+Social media,marketing,social media
+Community building,marketing,community building|community management|community engagement|developer community
+Public relations,marketing,public relations|media relations|press releases?|journalists
+Event marketing,marketing,event marketing|trade shows|field marketing|conferences|webinars
+Marketing attribution,marketing,attribution|marketing mix|multi-touch
+Conversion rate optimization,marketing,conversion rate|\bcro\b|landing pages?
+Account-based marketing,marketing,account-based|\babm\b
+Segmentation and personas,marketing,segmentation|personas
+Video production,marketing,video production|video editing|premiere pro|final cut
+Internal and executive comms,marketing,internal communications|executive communications|internal comms
+Customer onboarding,customer,customer onboarding|onboard(ing)? (new )?customers|implementations?
+Relationship management,customer,account management|client relationships|customer relationships|relationship management|trusted advisor
+Retention and churn,customer,churn|retention
+QBRs,customer,\bqbrs?\b|business reviews
+Customer success platforms (Gainsight),customer,gainsight|churnzero|totango|health scor
+"Ticketing (Zendesk, Intercom)",customer,zendesk|freshdesk|intercom|ticketing
+Troubleshooting,customer,troubleshoot
+Technical support and escalations,customer,technical support|tier 2|tier 3|escalations?
+Knowledge base,customer,knowledge base|help center|support articles
+Voice of the customer,customer,customer advocacy|voice of the customer|customer feedback
+SLAs,customer,\bslas?\b|service level
+NPS / CSAT,customer,\bnps\b|\bcsat\b|customer satisfaction
+Client-facing consulting,customer,consulting|professional services|client-facing|customer-facing
+Customer training,customer,customer training|end-user training|train(ing)? customers
+Financial modeling,finance,financial model
+Variance analysis,finance,variance analysis|budget vs\.? actual|budget-to-actual
+GAAP / IFRS,finance,\bgaap\b|\bifrs\b
+Month-end close,finance,month-end|close process|financial close|reconciliations?
+AP / AR,finance,accounts payable|accounts receivable|\bap/ar\b
+Revenue recognition,finance,revenue recognition|asc ?606
+Tax,finance,\btax
+Audit,finance,\baudit
+"SaaS metrics (ARR, CAC, LTV)",finance,\barr\b|\bmrr\b|unit economics|\bltv\b|\bcac\b|saas metrics
+"ERP (NetSuite, SAP)",finance,\berp\b|netsuite|\bsap\b|oracle financials|workday financials
+Treasury,finance,treasury|cash management|cash flow
+Payroll,finance,payroll
+Equity administration,finance,cap table|carta|equity administration|stock administration
+Procurement,finance,procurement|purchasing|purchase orders
+Board and investor reporting,finance,board reporting|investor relations|board decks?|board materials
+SEC reporting,finance,sec reporting|10-k|10-q
+Internal controls (SOX),finance,internal controls|\bsox\b|sarbanes
+Full-cycle recruiting,people,full[- ]cycle|end[- ]to[- ]end recruit|req load|recruiting
+Candidate sourcing,people,sourcing|boolean search|passive candidates|talent pipeline
+Interview process design,people,structured interview|interview process|candidate assessment|interview loops?
+Offer negotiation,people,offer negotiation|closing candidates|offer management|extend offers
+"ATS (Greenhouse, Lever)",tool,greenhouse|\blever\b|ashby|applicant tracking|\bats\b
+LinkedIn Recruiter,tool,linkedin recruiter
+Employer branding,people,employer brand
+Employee relations,people,employee relations|workplace investigations|investigations
+Performance management,people,performance management|performance reviews|calibration
+Compensation and leveling,people,compensation|total rewards|salary bands|leveling|job architecture
+Benefits administration,people,benefits admin|benefits programs|open enrollment|benefits
+"HRIS (Workday, Rippling)",people,\bhris\b|workday|bamboohr|rippling|hibob
+Employment law,people,employment law|labor law|\bflsa\b|\bfmla\b|\beeo\b
+Training and curriculum design,people,learning and development|\bl&d\b|training programs|instructional design|curriculum
+Org design and workforce planning,people,org(anizational)? design|workforce planning|headcount planning
+DEI programs,people,\bdei\b|\bdeib\b|diversity|inclusion
+Employee engagement,people,engagement surveys?|employee engagement|culture amp|lattice
+Employee onboarding,people,employee onboarding|new hire onboarding|new-hire onboarding
+People analytics,people,people analytics|hr analytics|workforce analytics
+Coaching,people,coaching|coach (managers|leaders)
+Contract drafting and review,legal,contract drafting|draft(ing)? contracts|contract review|commercial contracts|redlin|\bmsas?\b|commercial agreements
+Corporate governance,legal,corporate governance|board minutes|entity management|corporate secretary
+Intellectual property,legal,intellectual property|patents?|trademarks?
+"Privacy regulation (GDPR, CCPA)",legal,gdpr|ccpa|cpra|privacy law|data privacy|data protection
+Litigation,legal,litigation|disputes
+Regulatory compliance,legal,regulatory|compliance
+"Contract lifecycle (Ironclad, DocuSign)",legal,ironclad|docusign|contract lifecycle|\bclm\b
+Legal research,legal,legal research|westlaw|lexis
+M&A and due diligence,legal,\bm&a\b|mergers and acquisitions|due diligence
+Open-source licensing,legal,open[- ]source licens|oss licens

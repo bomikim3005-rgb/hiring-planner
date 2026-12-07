@@ -1,6 +1,7 @@
 streamlit
 pandas
 altair
+requests
 # Market data: BigQuery on Streamlit Cloud, local DuckDB file when developing
 google-cloud-bigquery
 db-dtypes

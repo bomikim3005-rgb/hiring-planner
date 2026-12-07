@@ -1,0 +1,71 @@
+role,name,family,title_pattern,search_titles
+engineering_manager,Engineering manager,Engineering,"engineering manager|manager.{0,4}software engineering|director.{0,15}engineering|head of engineering|vp.{0,6}engineering",engineering manager; software engineering manager; director of engineering; head of engineering
+product_marketing_manager,Product marketing manager,Marketing,product marketing,product marketing manager; product marketer; PMM
+technical_program_manager,Technical program manager,Product,technical program manager|\btpm\b,technical program manager; TPM; engineering program manager
+technical_product_manager,Technical product manager,Product,"technical product manager|product manager.{0,4}(technical|platform|api)",technical product manager; platform product manager; API product manager
+customer_success_manager,Customer success manager,Customer,customer success|client success|\bcsm\b,customer success manager; CSM; client success manager
+solutions_engineer,Solutions engineer,Sales,sales engineer|solutions? engineer|solutions? architect|pre-?sales|solutions consultant,solutions engineer; sales engineer; solutions architect; solutions consultant
+support_engineer,Support engineer,Customer,support engineer|technical support|application support|production support,support engineer; technical support engineer; application support engineer
+social_media_manager,Social media / community manager,Marketing,social media|community manager|community lead|developer relations|devrel|developer advocate,social media manager; community manager; developer advocate; developer relations
+analytics_engineer,Analytics engineer,Data,analytics engineer,analytics engineer; BI engineer; data analytics engineer
+data_engineer,Data engineer,Data,data engineer|data platform engineer|etl developer|big data engineer,data engineer; data platform engineer; ETL developer; big data engineer
+ml_engineer,Machine learning engineer,Data,machine learning engineer|\bml engineer|mlops|ai engineer|ai/ml engineer|applied ai engineer,machine learning engineer; ML engineer; MLOps engineer; AI engineer
+research_scientist,Research scientist (AI),Data,research scientist|research engineer|ai researcher|machine learning researcher,research scientist; research engineer; AI researcher; machine learning researcher
+data_scientist,Data scientist,Data,data scientist|(machine learning|\bml|applied|decision|quantitative|deep learning|ai) scientist,data scientist; machine learning scientist; applied scientist; decision scientist
+product_analyst,Product analyst,Data,product analyst|growth analyst,product analyst; growth analyst; product data analyst
+data_analyst,Data analyst,Data,(data|\bbi|business intelligence|analytics|reporting|marketing|insights) analyst|bi developer,data analyst; business intelligence analyst; BI analyst; analytics analyst; reporting analyst
+database_administrator,Database administrator,Data,database administrator|\bdba\b|database engineer|database reliability,database administrator; DBA; database engineer; database reliability engineer
+security_engineer,Security engineer,Security,security engineer|application security|appsec|product security|cloud security|security architect|offensive security,security engineer; application security engineer; product security engineer; cloud security engineer
+security_analyst,Security analyst,Security,security analyst|soc analyst|security operations|threat (intelligence|detection|hunter)|incident responder|cyber ?security analyst,security analyst; SOC analyst; cybersecurity analyst; threat intelligence analyst
+grc_analyst,Security GRC analyst,Security,"\bgrc\b|governance.{0,12}risk|security compliance|compliance analyst|it audit|technology auditor|internal audit|risk analyst",GRC analyst; security compliance analyst; IT auditor; risk and compliance analyst
+site_reliability_engineer,Site reliability engineer,Engineering,site reliability|\bsre\b|production engineer|reliability engineer,site reliability engineer; SRE; production engineer; reliability engineer
+devops_engineer,DevOps / platform engineer,Engineering,devops|platform engineer|infrastructure engineer|build engineer|release engineer|developer productivity,DevOps engineer; platform engineer; infrastructure engineer; build and release engineer
+cloud_engineer,Cloud engineer,Engineering,cloud engineer|cloud architect|cloud infrastructure|cloud operations,cloud engineer; cloud architect; cloud infrastructure engineer
+qa_engineer,QA / test engineer,Engineering,\bqa\b|quality assurance|test engineer|\bsdet\b|automation engineer|quality engineer|software tester,QA engineer; SDET; test automation engineer; quality engineer
+embedded_engineer,Embedded / firmware engineer,Engineering,embedded|firmware,embedded software engineer; firmware engineer; embedded engineer
+hardware_engineer,Hardware engineer,Engineering,hardware engineer|electrical engineer|asic|fpga|silicon|pcb design,hardware engineer; electrical engineer; FPGA engineer; ASIC engineer
+mobile_engineer,Mobile engineer,Engineering,mobile|\bios\b|android,mobile engineer; iOS engineer; Android engineer; mobile developer
+frontend_engineer,Frontend engineer,Engineering,front[- ]?end|\bui engineer|web developer|web engineer|react developer,frontend engineer; front-end developer; UI engineer; web developer
+backend_engineer,Backend engineer,Engineering,back[- ]?end|api engineer|server engineer|distributed systems engineer,backend engineer; back-end developer; API engineer; server engineer
+fullstack_engineer,Full-stack engineer,Engineering,full[- ]?stack,full stack engineer; full-stack developer; fullstack engineer
+technical_writer,Technical writer,Engineering,technical writer|documentation (engineer|writer|specialist)|developer content,technical writer; documentation engineer; developer documentation writer
+software_engineer,Software engineer,Engineering,software|\bswe\b|developer|programmer|software development engineer|member of technical staff|\bengineer\b,software engineer; software developer; SWE; member of technical staff
+product_manager,Product manager,Product,"product manager|product owner|head of product|director.{0,12}product|vp.{0,6}product|group product",product manager; senior product manager; product owner; group product manager
+program_manager,Program manager,Product,program manager|programme manager,program manager; business program manager; operations program manager
+project_manager,Project manager,Product,project manager|scrum master|delivery manager|project coordinator,project manager; scrum master; delivery manager; project coordinator
+ux_researcher,UX researcher,Design,"ux research|user research|design research|research (manager|lead).{0,8}ux",UX researcher; user researcher; design researcher
+content_designer,Content designer / UX writer,Design,content designer|ux writer|content strategist|ux content,content designer; UX writer; content strategist
+product_designer,Product designer,Design,product designer|ux designer|ui designer|ux/ui|ui/ux|interaction designer|experience designer|design lead|web designer,product designer; UX designer; UI/UX designer; interaction designer
+visual_designer,Visual / brand designer,Design,visual designer|graphic designer|brand designer|motion designer|creative designer|illustrator,visual designer; brand designer; graphic designer; motion designer
+it_manager,IT manager,IT,"it manager|director.{0,6}\bit\b|head of it|it director|director of information technology",IT manager; IT director; head of IT
+network_engineer,Network engineer,IT,network engineer|network administrator|network architect,network engineer; network administrator; network architect
+systems_administrator,Systems administrator,IT,systems? administrator|sysadmin|it administrator|it systems engineer|systems engineer,systems administrator; sysadmin; IT systems engineer; IT administrator
+it_support,IT support specialist,IT,it support|help ?desk|service desk|desktop support|it technician|it specialist|it analyst,IT support specialist; help desk technician; desktop support; IT technician
+sales_manager,Sales manager / leader,Sales,"sales manager|director.{0,10}sales|head of sales|vp.{0,6}sales|sales director|sales leader|regional sales",sales manager; sales director; head of sales; regional sales manager
+sales_operations,Sales / revenue operations,Sales,sales operations|revenue operations|revops|sales ops|deal desk|gtm operations,sales operations manager; revenue operations manager; RevOps; deal desk
+sales_development_rep,Sales development rep,Sales,sales development|business development rep|\bsdr\b|\bbdr\b|inside sales,sales development representative; SDR; BDR; business development representative
+account_manager,Account manager,Sales,account manager|client manager|key account,account manager; key account manager; client manager
+partnerships_manager,Partnerships manager,Sales,partnerships?|business development manager|alliances|channel (manager|sales),partnerships manager; business development manager; channel manager; alliances manager
+account_executive,Account executive,Sales,account executive|\bae\b|sales executive|sales representative|enterprise sales,account executive; enterprise account executive; sales executive; AE
+marketing_operations,Marketing operations manager,Marketing,marketing operations|marketing ops|marketing automation|marketing technolog,marketing operations manager; marketing ops; marketing automation manager
+growth_marketing_manager,Growth / performance marketer,Marketing,growth market|performance market|demand gen|acquisition market|lifecycle market|digital market|paid (media|acquisition)|user acquisition,growth marketing manager; performance marketing manager; demand generation manager; lifecycle marketing manager
+content_marketing_manager,Content marketer,Marketing,content market|copywriter|content writer|content manager|editor|content lead,content marketing manager; content marketer; copywriter; content writer
+seo_specialist,SEO specialist,Marketing,\bseo\b|search engine,SEO specialist; SEO manager; search marketing manager
+communications_manager,Communications / PR manager,Marketing,communications|public relations|\bpr (manager|lead|specialist)|comms,communications manager; PR manager; public relations manager; corporate communications
+marketing_manager,Marketing manager,Marketing,"marketing manager|marketing director|head of marketing|vp.{0,6}marketing|brand manager|field marketing|marketing lead|cmo\b",marketing manager; marketing director; head of marketing; field marketing manager
+implementation_manager,Implementation / onboarding manager,Customer,implementation|onboarding (manager|specialist|consultant)|professional services|deployment (manager|engineer|strategist)|technical account manager,implementation manager; onboarding specialist; technical account manager; professional services consultant
+support_specialist,Customer support specialist,Customer,customer support|support specialist|customer service|support (associate|representative|agent)|customer care|customer experience,customer support specialist; customer support representative; customer experience specialist
+chief_of_staff,Chief of staff,Operations,chief of staff,chief of staff
+business_operations,Business operations / strategy,Operations,business operations|bizops|strategy (&|and) operations|strategic operations|strategy manager|corporate strategy|strategic finance,business operations manager; strategy and operations; bizops; strategic finance
+business_analyst,Business analyst,Operations,business analyst|business systems analyst|systems analyst|operations analyst,business analyst; business systems analyst; operations analyst
+procurement_specialist,Procurement specialist,Operations,procurement|purchasing|buyer|sourcing (manager|specialist)|vendor manager,procurement specialist; procurement manager; buyer; sourcing manager
+operations_manager,Operations manager,Operations,"operations manager|operations associate|operations lead|head of operations|director.{0,12}operations|office manager|workplace",operations manager; head of operations; workplace manager; office manager
+accountant,Accountant / controller,Finance,accountant|accounting|controller|bookkeeper|\btax\b|revenue (accountant|manager)|payroll,accountant; senior accountant; accounting manager; controller
+financial_analyst,Financial analyst (FP&A),Finance,financial analyst|fp&a|finance analyst|financial planning|finance manager|finance (business )?partner|finance director|head of finance|cfo\b,financial analyst; FP&A analyst; FP&A manager; finance manager
+recruiter,Recruiter,People,recruit|talent acquisition|sourcer|talent partner,recruiter; technical recruiter; talent acquisition partner; sourcer
+total_rewards,Compensation / total rewards,People,compensation|total rewards|benefits (manager|specialist|analyst),compensation analyst; total rewards manager; compensation manager; benefits manager
+learning_development,Learning and development,People,learning (and|&) development|\bl&d\b|learning experience|instructional designer|training (manager|specialist)|enablement,learning and development manager; L&D specialist; instructional designer; enablement manager
+people_operations,People operations / HRIS,People,people operations|hr operations|\bhris\b|people ops|hr coordinator|people systems|hr specialist,people operations specialist; HR operations; HRIS analyst; people ops
+hr_business_partner,HR business partner,People,"hr business partner|hrbp|people partner|human resources|hr generalist|hr manager|head of people|people lead|director.{0,10}people",HR business partner; HRBP; people partner; HR generalist
+paralegal,Paralegal / legal operations,Legal,paralegal|legal operations|legal ops|contracts? (manager|administrator|specialist)|legal assistant,paralegal; legal operations manager; contracts manager; legal assistant
+corporate_counsel,Corporate / product counsel,Legal,counsel|attorney|lawyer|general counsel|legal director|head of legal|privacy,corporate counsel; product counsel; commercial counsel; privacy counsel
